@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="410" viewBox="0 0 720 410">
+<title>ARA 848 — área afetada por tipo de dano</title>
+<rect width="720" height="410" fill="#241a12"/>
+<text x="48" y="40" font-family="sans-serif" font-size="19" fill="#f2e3c2">Área afetada por tipo de dano — foto da demo (1962)</text>
+<text x="48" y="94" font-family="sans-serif" font-size="15" fill="#d8c8a8">mancha ×1</text>
+<rect x="190" y="76" width="420.0" height="26" rx="4" fill="#a8763e"/>
+<text x="618" y="94" font-family="sans-serif" font-size="15" fill="#f2e3c2">6.0%</text>
+<text x="48" y="140" font-family="sans-serif" font-size="15" fill="#d8c8a8">poeira ×1</text>
+<rect x="190" y="122" width="280.0" height="26" rx="4" fill="#c9b896"/>
+<text x="478" y="140" font-family="sans-serif" font-size="15" fill="#f2e3c2">4.0%</text>
+<text x="48" y="186" font-family="sans-serif" font-size="15" fill="#d8c8a8">risco ×2</text>
+<rect x="190" y="168" width="259.0" height="26" rx="4" fill="#f4ecd8"/>
+<text x="457" y="186" font-family="sans-serif" font-size="15" fill="#f2e3c2">3.7%</text>
+<text x="48" y="232" font-family="sans-serif" font-size="15" fill="#d8c8a8">dobra ×1</text>
+<rect x="190" y="214" width="210.0" height="26" rx="4" fill="#e8dcc0"/>
+<text x="408" y="232" font-family="sans-serif" font-size="15" fill="#f2e3c2">3.0%</text>
+<text x="48" y="278" font-family="sans-serif" font-size="15" fill="#d8c8a8">mofo ×1</text>
+<rect x="190" y="260" width="126.0" height="26" rx="4" fill="#7a9a62"/>
+<text x="324" y="278" font-family="sans-serif" font-size="15" fill="#f2e3c2">1.8%</text>
+<text x="48" y="324" font-family="sans-serif" font-size="16" fill="#ffd27a">recuperabilidade 74.5/100 · tempo estimado 105 min · 11 etapas</text>
+<text x="48" y="392" font-family="sans-serif" font-size="12" fill="#a89878">ARA 848 · Restauração de Fotos · determinístico, gerado pelo comando grafico</text>
+</svg>
